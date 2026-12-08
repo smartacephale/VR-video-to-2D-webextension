@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "VR video to 2D",
+  "version": "2.0.5",
+  "description": "Fix VR video to 2D with a pure WebGL2 rectilinear overlay for HTML5 video players, featuring drag-to-look, scroll-to-zoom, and temporary error badge feedback.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "VR-video-to-2D@VR-video-to-2D.local",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "VR video to 2D",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
