@@ -4,6 +4,11 @@
   "version": "2.0.5",
   "description": "Fix VR video to 2D with a pure WebGL2 rectilinear overlay for HTML5 video players, featuring drag-to-look, scroll-to-zoom, and temporary error badge feedback.",
   "homepage_url": "https://github.com/smartacephale/VR-video-to-2D-webextension",
+  "author": "Violent Orangutan",
+  "developer": {
+    "name": "Violent Orangutan",
+    "url": "https://github.com/smartacephale"
+  },
   "browser_specific_settings": {
     "gecko": {
       "id": "VR-video-to-2D@VR-video-to-2D.local",
